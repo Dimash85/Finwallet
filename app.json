@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Finwallet",
+    "slug": "finwallet",
+    "version": "0.1.0",
+    "sdkVersion": "50.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "orientation": "portrait",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.finwallet"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
